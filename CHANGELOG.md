@@ -1,6 +1,6 @@
 # Changelog
 
-## 0.1.0 (not released yet)
+## 0.1.0 (2026-12-27)
 
 - First version: `Devalue::stringify()`, `Devalue::parse()` and
   `Devalue::unflatten()` for the devalue 6 format, byte for byte the same as
