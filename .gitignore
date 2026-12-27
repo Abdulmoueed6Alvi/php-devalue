@@ -1,0 +1,5 @@
+vendor/
+composer.lock
+.phpunit.cache/
+tests/js/node_modules/
+.phpunit.result.cache
